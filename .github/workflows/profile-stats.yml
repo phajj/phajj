@@ -27,7 +27,7 @@ jobs:
         continue-on-error: true
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide=stars&hide_rank=true
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&hide=stars,contribs&show=prs_merged&hide_rank=true
           path: profile-stats/stats.svg
           token: ${{ secrets.STATS_TOKEN || github.token }}
           fail_on_error: "true"
