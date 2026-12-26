@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 
-# Shared by both profile workflows, so they never push at the same time
+# Runs one at a time, so two runs never push at the same time
 concurrency:
   group: profile-updates
   cancel-in-progress: false
