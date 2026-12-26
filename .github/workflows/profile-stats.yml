@@ -2,14 +2,16 @@ name: Profile Stats
 
 on:
   schedule:
-    - cron: "30 6 * * *"
+    - cron: "0 3 * * *" # 3:00 AM Eastern, every night
+      timezone: "America/New_York"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# Shared by both profile workflows, so they never push at the same time
 concurrency:
-  group: profile-stats
+  group: profile-updates
   cancel-in-progress: false
 
 jobs:
