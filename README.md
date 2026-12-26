@@ -19,10 +19,6 @@ This repository showcases my coursework and projects, both current and completed
 </p>
 
 <p align="center">
-  <img src="profile-3d-contrib/radar_contrib_only.svg" alt="Contribution Radar Chart" height="250" />
-</p>
-
-<p align="center">
   <img src="profile-stats/weekdays.svg" alt="Contributions by Weekday" />
 </p>
 
