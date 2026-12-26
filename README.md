@@ -22,6 +22,10 @@ This repository showcases my coursework and projects, both current and completed
   <img src="profile-3d-contrib/radar_contrib_only.svg" alt="Contribution Radar Chart" height="250" />
 </p>
 
+<p align="center">
+  <img src="profile-stats/weekdays.svg" alt="Contributions by Weekday" />
+</p>
+
 ##  Programming Languages
 ![Java](https://img.shields.io/badge/Java-C0392B?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
