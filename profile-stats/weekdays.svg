@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="195" viewBox="0 0 340 195" role="img" aria-labelledby="title description">
+  <title id="title">Contributions by Weekday</title>
+  <desc id="description">Past year. Sun: 78, Mon: 116, Tue: 114, Wed: 75, Thu: 59, Fri: 78, Sat: 124</desc>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, sans-serif; fill: #C3D1D9; }
+    .title { font-size: 18px; font-weight: 600; fill: #58A6FF; }
+    .label { font-size: 12px; text-anchor: middle; }
+  </style>
+  <rect width="100%" height="100%" rx="4.5" fill="#0D1117"/>
+  <text class="title" x="25" y="35">Contributions by Weekday</text>
+  <text x="25" y="52" font-size="11">Past year</text>
+  <path fill="#1F6FEB" d="M33.7,160 V113.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="45.7" y="102.7">78</text><text class="label" x="45.7" y="178">Sun</text>
+  <path fill="#1F6FEB" d="M75.1,160 V89.2 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="87.1" y="78.2">116</text><text class="label" x="87.1" y="178">Mon</text>
+  <path fill="#1F6FEB" d="M116.6,160 V90.5 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="128.6" y="79.5">114</text><text class="label" x="128.6" y="178">Tue</text>
+  <path fill="#1F6FEB" d="M158.0,160 V115.6 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="170.0" y="104.6">75</text><text class="label" x="170.0" y="178">Wed</text>
+  <path fill="#1F6FEB" d="M199.4,160 V125.9 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="211.4" y="114.9">59</text><text class="label" x="211.4" y="178">Thu</text>
+  <path fill="#1F6FEB" d="M240.9,160 V113.7 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="252.9" y="102.7">78</text><text class="label" x="252.9" y="178">Fri</text>
+  <path fill="#1F6FEB" d="M282.3,160 V84.0 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 V160 Z"/><text class="label" x="294.3" y="73.0">124</text><text class="label" x="294.3" y="178">Sat</text>
+</svg>
