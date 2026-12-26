@@ -51,7 +51,7 @@ jobs:
             -o streak.tmp
           grep -q "<svg" streak.tmp && mv streak.tmp profile-stats/streak.svg
 
-      - name: Weekday card
+      - name: Weekday card and recent repos
         continue-on-error: true
         run: python3 scripts/update_activity_stats.py
         env:
@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A profile-stats
+          git add -A profile-stats README.md
           if git commit -m "Update profile stats"; then
             git pull --rebase
             git push
