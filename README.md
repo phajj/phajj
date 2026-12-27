@@ -24,11 +24,11 @@ This repository showcases my coursework and projects, both current and completed
 
 ### Recently Active Repositories
 <!-- recent-repos:start -->
-- [terminal-settings](https://github.com/phajj/terminal-settings) (Shell, Dec 26, 2026): Backup of my personal Linux and Windows Terminal Settings and Extensions
+- [peterhajj.com](https://github.com/phajj/peterhajj.com) (HTML, Dec 27, 2026): My personal portfolio website
+- [terminal-settings](https://github.com/phajj/terminal-settings) (PowerShell, Dec 26, 2026): Backup of my personal Linux and Windows Terminal settings and extensions
 - [Hard-Drive-Reliability-Analysis](https://github.com/phajj/Hard-Drive-Reliability-Analysis) (Python, Dec 16, 2026): Data Modeling and Simulation project, analyzing the lifespans and reliability of hard drives.
 - [Hajj-Higgins-Salamanca-CSC3210-FinalProject](https://github.com/phajj/Hajj-Higgins-Salamanca-CSC3210-FinalProject) (JavaScript, Dec 15, 2026): Season and Lunar Simulation (Computer Graphics Final Project)
 - [Hajj-Higgins-Salamanca-CSC3210-Project1](https://github.com/phajj/Hajj-Higgins-Salamanca-CSC3210-Project1) (JavaScript, Dec 8, 2026): Computer Graphics Project 1
-- [Hajj-Higgins-Salamanca-CSC3210-Project5](https://github.com/phajj/Hajj-Higgins-Salamanca-CSC3210-Project5) (JavaScript, Nov 12, 2026): Computer Graphics Project 5, Procedural-Generated Forest Walking Sim
 <!-- recent-repos:end -->
 
 ##  Programming Languages
